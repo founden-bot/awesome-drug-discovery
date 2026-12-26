@@ -312,6 +312,7 @@ Computational methods for identifying and developing new drug candidates.
 - [cleanmol](https://github.com/nurtilekgalimov/cleanmol) - Python library for cleaning, standardizing, and preparing molecular structures for cheminformatics workflows.
 
 ## Utility and Workflow Tools
+- [Labweave](https://labweave.co/labs/commercial) - Open directory of 306 US and European commercial CROs and university core facilities with published pricing, turnaround times, GLP/GMP/ISO standards, an AI wet-lab validation planner, and a keyless MCP server.
 - [ProteinsPlus](https://proteins.plus/) - A web-based platform designed to assist life scientists in analyzing and working with protein structures.
 - [OPSIN](https://opsin.ch.cam.ac.uk) - Convert IUPAC names to chemical structures.
 - [OSRA](https://cactus.nci.nih.gov/cgi-bin/osra/index.cgi) - Extract chemical structures from images.
